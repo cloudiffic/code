@@ -1,0 +1,172 @@
+Summary
+Basics
+Name
+Corporate Supervised iPhone Restrictions
+Description
+Corporate Supervised iPhone Restrictions
+Platform
+iOS/iPadOS
+Profile type
+Device restrictions
+Configuration settings
+App Store, Doc Viewing, Gaming
+Block viewing corporate documents in unmanaged apps
+Yes
+Treat AirDrop as an unmanaged destination
+Yes
+Block viewing non-corporate documents in corporate apps
+Yes
+Allow copy/paste to be affected by managed open-in
+Yes
+Block in-app purchases
+Yes
+Block download of explicit sexual content in Apple Books
+Yes
+Block automatic app downloads
+Yes
+Block adding Game Center friends
+Yes
+Block Game Center
+Yes
+Block multiplayer gaming in the Game Center
+Yes
+Block access to network drive in Files app
+Yes
+Built-in apps
+Block Siri while device is locked
+Yes
+Require Safari fraud warnings
+Yes
+Block internet search results from Spotlight
+Yes
+Safari cookies
+Allow all cookies, and block cross site tracking
+Block Safari pop-ups
+Yes
+Block removal of system apps from device
+Yes
+Cloud and Storage
+Force encrypted backup
+Yes
+Block managed apps from storing data in iCloud
+Yes
+Block backup of enterprise books
+Yes
+Block notes and highlights sync for enterprise books
+Yes
+Block iCloud Photos sync
+Yes
+Block iCloud Photo Library
+Yes
+Block My Photo Stream
+Yes
+Block Handoff
+Yes
+Block iCloud backup
+Yes
+Block iCloud document and data sync
+Yes
+Block iCloud Keychain sync
+Yes
+Block iCloud Private Relay
+Yes
+Connected devices
+Require AirPlay outgoing requests pairing password
+Yes
+Block Apple Watch auto unlock
+Yes
+Block AirDrop
+Yes
+Block pairing with Apple Watch
+Yes
+Block pairing with non-Configurator hosts
+Yes
+Block AirPrint
+Yes
+Block access to USB drive in Files app
+Yes
+General
+Block sending diagnostic and usage data to Apple
+Yes
+Block screenshots and screen recording
+Yes
+Block untrusted TLS certificates
+Yes
+Force limited ad tracking
+Yes
+Block trusting new enterprise app authors
+Yes
+Limit Apple personalized advertising
+Yes
+Block modification of account settings
+Yes
+Block Screen Time
+Yes
+Block users from erasing all content and settings on device
+Yes
+Block modification of device name
+Yes
+Block removing apps
+Yes
+Block app clips
+Yes
+Force automatic date and time
+Yes
+Defer software updates
+Yes
+Delay default visibility of software updates
+7
+Locked Screen Experience
+Block Control Center access in lock screen
+Yes
+Block Notification Center access in lock screen
+Yes
+Block Today view in lock screen
+Yes
+Block Wallet notifications in lock screen
+Yes
+Password
+Require password
+Yes
+Block simple passwords
+Yes
+Required password type
+Numeric
+Minimum password length
+6
+Number of sign-in failures before wiping device
+10
+Maximum minutes after screen lock before password is required
+Immediately
+Maximum minutes of inactivity until screen locks
+Immediately
+Password expiration (days)
+365
+Prevent reuse of previous passwords
+5
+Block password proximity requests
+Yes
+Block password sharing
+Yes
+Require Touch ID or Face ID authentication for AutoFill of password or credit card information
+Yes
+Shared iPad
+Block Shared iPad temporary sessions​
+Yes
+Wireless
+Block global background fetch while roaming
+Yes
+Block voice dialing while device is locked
+Yes
+Block personal hotspot
+Yes
+Block changes to app cellular data usage settings
+Yes
+Block changes to cellular plan settings
+Yes
+Block modification of personal hotspot
+Yes
+Require joining Wi-Fi networks only using configuration profiles
+Yes
+Require devices to use Wi-Fi networks set up via configuration profiles
+Yes
